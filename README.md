@@ -28,5 +28,5 @@ Currently looking for software engineering opportunities where I can contribute 
 
 - **Email:** joy.0839b@gmail.com
 - **LinkedIn:** [Harshit Bishnoi](https://www.linkedin.com/in/harshitbishnoi)
-- **X:** [@Obrakar](https://x.com/Obrakar)
+- **X:** [@Obrakar](https://x.com/untitled_pg)
 - **Instagram:** [@perspicaciousguy](https://www.instagram.com/perspicaciousguy/)
